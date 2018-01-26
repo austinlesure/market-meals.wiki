@@ -1,15 +1,19 @@
-# FARMER USER
-1. As a user, I can enter the **types of goods** I will be bringing to which market(s) on which date(s), if it is organic or not, and rough quantity (few, some, many).
-2. As user, I can add **recipes** for a specific type of goods.
-3. As a user, I can edit my **user profile** (aka Farmer Profile) with my company name, location, contact info (phone, email, address), URL and encrypted password. 
-4. As a user, I can toggle certain items in my **whole product list** as available/not available.
-5. As a user, I receive prompts after each saved **market day** to update the status of my products. 
+FARMER USER
+1. As a user, I can enter the types of goods I will be bringing to which market(s) on which date(s), if it is organic or not, and rough quantity (few, some, many).
+2. As user, I can add recipes for a specific type of goods.
+3. As a user, I can edit my user profile (aka Farmer Profile) with my company name, location, contact info (phone, email, address), URL and hidden password. 
+4. As a user, I can set certain goods' status to sold out for a certain market on a certain date. 
+5. As a user, I can toggle certain items in my whole product list as available/not available.
+6. As a user, I receive prompts after each saved market day to update the status of my products. 
 
-NICE TO HAVE: As a user, I can set certain goods' status on my **whole product list**, to sold out for a certain market on a certain date. 
+SHOPPER USER
 
-# SHOPPER USER
-
-1. As a user, I can edit my **user profile** (aka Shopper Profile) with email address and encrypted password. 
+1. As a user, I can edit my user profile (aka Shopper Profile) with email address and hidden password. 
+2. As a user, I can view a map with markets that are in my general area, and how far they are from me based on zip code.
+3. As a user, I can see a page for each market, with a list of produce available.
+4. As a user, I can see what farmers are bringing each type of produce.
+5. As a user, I can specify if I want to see all produce available or just organic.
 
 
 NICE TO HAVE: As a user, I can receive alerts for certain items and locations. 
+Nice to have: As a user, I can rely on location data to help locate nearby markets.
