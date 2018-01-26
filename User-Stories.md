@@ -6,14 +6,17 @@
 5. As a user, I can toggle certain items in my whole product list as available/not available.
 6. As a user, I receive prompts after each saved market day to update the status of my products. 
 
-SHOPPER USER
+# SHOPPER USER
 
 1. As a user, I can edit my user profile (aka Shopper Profile) with email address and hidden password. 
 2. As a user, I can view a map with markets that are in my general area, and how far they are from me based on zip code.
 3. As a user, I can see a page for each market, with a list of produce available.
 4. As a user, I can see what farmers are bringing each type of produce.
 5. As a user, I can specify if I want to see all produce available or just organic.
+6. As a user, I can click on farms and go to their profile page.
+7. As a user, I can see what recipes are suggested that utilize the produce available at each market.
 
 
-NICE TO HAVE: As a user, I can receive alerts for certain items and locations. 
+NICE TO HAVE: As a user, I can receive alerts for certain items and locations.
+ 
 Nice to have: As a user, I can rely on location data to help locate nearby markets.
