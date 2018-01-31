@@ -1,6 +1,6 @@
 Welcome to the market-meals wiki!
 
-[Documentation] (Documentation)
+[Documentation](Documentation)
 
 [User Stories](User-Stories)
 
