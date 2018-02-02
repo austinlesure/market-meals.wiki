@@ -24,3 +24,10 @@ NICE TO HAVE: As a user, I can **search for farms and for products** that are av
 NICE TO HAVE: As a user, I can receive **alerts** for certain items and locations. How far away it is.
  
 NICE TO HAVE: As a user, I can rely on location data to help **locate nearby markets**.
+
+
+Tentative Agenda: 
+
+MVP: March 1st, 2018
+The Rest: March 21st, 2018
+Nice to Haves: EoC
