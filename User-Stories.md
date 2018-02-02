@@ -19,7 +19,7 @@
 7. As a user, I can see what **recipes** are suggested that utilize the produce available at each market.
 
 
-NICE TO HAVE: As a user, I can search for farms and for products that are available (and at which farms). 
+NICE TO HAVE: As a user, I can **search for farms and for products** that are available (and at which farms). 
 
 NICE TO HAVE: As a user, I can receive **alerts** for certain items and locations. How far away it is.
  
