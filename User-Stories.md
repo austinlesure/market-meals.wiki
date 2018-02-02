@@ -26,8 +26,3 @@ NICE TO HAVE: As a user, I can receive **alerts** for certain items and location
 NICE TO HAVE: As a user, I can rely on location data to help **locate nearby markets**.
 
 
-# Tentative Agenda: 
-
-1. MVP: March 1st, 2018
-1. The Rest: March 21st, 2018
-1. Nice to Haves: EoC
