@@ -6,4 +6,6 @@ Welcome to the market-meals wiki!
 
 [Wireframes](Wireframes)
 
+[Data Queries](Data-Queries)
+
 [Schedule](Schedule)
