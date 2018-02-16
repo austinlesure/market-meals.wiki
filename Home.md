@@ -9,3 +9,5 @@ Welcome to the market-meals wiki!
 [Data Queries](Data-Queries)
 
 [Schedule](Schedule)
+
+[Definition of Done](Definition-of-Done)
