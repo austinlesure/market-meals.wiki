@@ -1,7 +1,7 @@
 # Digital Wireframes (v1)
 
 ## Digital Wireframes
-[Market Meals Wireframes](https://preview.uxpin.com/e298fdd7d2661eb65d504e9141caa3d217c7273b#/pages/80218279)
+Go to: [Market Meals Wireframes](https://preview.uxpin.com/e298fdd7d2661eb65d504e9141caa3d217c7273b#/pages/80218279)
 
 # Sketched Wireframes (v0)
 ## Farm Profile Page
